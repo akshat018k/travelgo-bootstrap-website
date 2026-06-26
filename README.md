@@ -118,13 +118,6 @@ This project covers
 
 ---
 
-## 👨‍💻 Author
-
-**Akshat Kumbhani**
-
-GitHub:
-https://github.com/akshat018k
-
 ---
 
 ## 📄 License
